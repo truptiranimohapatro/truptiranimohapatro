@@ -5,7 +5,7 @@
 
 ---
 
-<h3 align="center">Aspiring Data Analyst | Excel · Power BI · SQL · Python · Tableau</h3>
+<h3 align="center">Aspiring Data Analyst | Excel · Power BI · SQL · Python </h3>
 
 <a href="https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/" target="blank"><img align="center" src="https://img.shields.io/badge/-Trupti_Rani_Mohapatro-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn" height="20" /></a>
 <a href="mailto:truptiranimohapatro@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" height="20" /></a>
@@ -15,17 +15,15 @@
 
 - 👩‍💻 All about me is at [My LinkedIn](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/)
 
-- 🔭 I'm currently working on Data Analytics, Excel, SQL, Power BI & Data Visualization
+- 🔭 I'm currently working on Data Analytics, Excel · Power BI · SQL · Python & Data Visualization
 
-- 🌱 Exploring Python, Data Storytelling, Generative AI & Agentic AI
+- 🌱 Exploring Data Storytelling, Generative AI & Agentic AI
 
 - 🎓 M.Tech in Processing and Food Engineering
 
-- 💬 Ask me about `var topics = [ "Excel", "SQL", "Power BI", "DAX", "Data Visualization" ]`
+- 💬 Ask me about `var topics = [ "Excel", "Python", "SQL", "Power BI", "DAX", "Data Visualization" ]`
 
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/trupti-rani-mohapatro-99545a36a/) / [Email](mailto:truptiranimohapatro@gmail.com)
-
-- ⚡ Fun fact: 🎨 Drawing 📚 Reading Books ❤️ Learning new things 🍲 Food innovation
 
 <h3 align="left">What are my featured projects:question: 👨‍💻 🛰️</h3>
 
@@ -33,7 +31,6 @@
 <code>[HR Analytics Dashboard - Power BI Dashboard](https://github.com/truptiranimohapatro/hr-analytics-dashboard-powerbi)</code> 📊
 <br>
 Employee attrition, workforce demographics, salary distribution, department performance and job satisfaction, with interactive KPIs, visualizations and DAX measures.
-
 
 <code>[Netflix Content Analysis - Power BI Dashboard](https://github.com/truptiranimohapatro/netflix-data-analysis-powerbi)</code> 📊
 <br>
