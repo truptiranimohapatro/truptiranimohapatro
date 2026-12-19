@@ -28,31 +28,31 @@
 <h3 align="left">What are my featured projects:question: 👨‍💻 🛰️</h3>
 
 
-<code>[Pizza Sales Analysis - SQL](https://github.com/truptiranimohapatro/pizza-sales-analysis-sql)</code> 📊
+<code>[Pizza Sales Analysis - SQL](https://github.com/truptiranimohapatro/pizza-sales-analysis-sql)</code> 
 <br>
 Analyzed pizza sales data using MySQL to evaluate revenue performance, customer ordering patterns, pizza category contribution and product-level sales trends. Used SQL Joins, Aggregate Functions, Subqueries and Window Functions to identify top-selling pizzas, peak ordering hours and revenue trends.
 
-<code>[HR Analytics Dashboard - Power BI Dashboard](https://github.com/truptiranimohapatro/hr-analytics-dashboard-powerbi)</code> 📊
+<code>[HR Analytics Dashboard - Power BI Dashboard](https://github.com/truptiranimohapatro/hr-analytics-dashboard-powerbi)</code> 
 <br>
 Employee attrition, workforce demographics, salary distribution, department performance and job satisfaction, with interactive KPIs, visualizations and DAX measures.
 
-<code>[Netflix Content Analysis - Power BI Dashboard](https://github.com/truptiranimohapatro/netflix-data-analysis-powerbi)</code> 📊
+<code>[Netflix Content Analysis - Power BI Dashboard](https://github.com/truptiranimohapatro/netflix-data-analysis-powerbi)</code> 
 <br>
 Netflix content analysis by genre, country, release year, ratings and duration, with interactive KPIs, visualizations and DAX measures.
 
-<code>[Blinkit Sales Analysis - Power BI Dashboard](https://github.com/truptiranimohapatro/blinkit-sales-analysis-powerbi)</code> 📊
+<code>[Blinkit Sales Analysis - Power BI Dashboard](https://github.com/truptiranimohapatro/blinkit-sales-analysis-powerbi)</code> 
 <br>
 Sales performance by item type, outlet size, location and customer ratings, with KPIs and DAX measures.
 
-<code>[PhonePe UPI Transactions Analysis - Excel Dashboard](https://github.com/truptiranimohapatro/phonepe-upi-transaction-analysis-excel)</code> 📊
+<code>[PhonePe UPI Transactions Analysis - Excel Dashboard](https://github.com/truptiranimohapatro/phonepe-upi-transaction-analysis-excel)</code> 
 <br>
 UPI transaction trends across time, states and categories, built with pivot tables, charts and slicers.
 
-<code>[Amazon E-Commerce Sales Dashboard - Excel](https://github.com/truptiranimohapatro/amazon-sales-dashboard-excel)</code> 📊
+<code>[Amazon E-Commerce Sales Dashboard - Excel](https://github.com/truptiranimohapatro/amazon-sales-dashboard-excel)</code> 
 <br>
 Revenue, orders and average order value analysed by product category, region and month in an interactive dashboard.
 
-<code>[Swiggy Food Delivery Data Analysis - Excel](https://github.com/truptiranimohapatro/swiggy-sales-dashboard-excel)</code> 📊
+<code>[Swiggy Food Delivery Data Analysis - Excel](https://github.com/truptiranimohapatro/swiggy-sales-dashboard-excel)</code> 
 <br>
 Ordering behaviour, delivery time, ratings and restaurant performance across cities and cuisines.
 
