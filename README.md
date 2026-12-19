@@ -28,6 +28,10 @@
 <h3 align="left">What are my featured projects:question: 👨‍💻 🛰️</h3>
 
 
+<code>[Pizza Sales Analysis - SQL](https://github.com/truptiranimohapatro/pizza-sales-analysis-sql)</code> 📊
+<br>
+Analyzed pizza sales data using MySQL to evaluate revenue performance, customer ordering patterns, pizza category contribution and product-level sales trends. Used SQL Joins, Aggregate Functions, Subqueries and Window Functions to identify top-selling pizzas, peak ordering hours and revenue trends.
+
 <code>[HR Analytics Dashboard - Power BI Dashboard](https://github.com/truptiranimohapatro/hr-analytics-dashboard-powerbi)</code> 📊
 <br>
 Employee attrition, workforce demographics, salary distribution, department performance and job satisfaction, with interactive KPIs, visualizations and DAX measures.
